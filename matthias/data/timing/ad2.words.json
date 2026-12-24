@@ -1,0 +1,922 @@
+[
+{
+"text": "Das",
+"start": 0.0,
+"end": 0.24
+},
+{
+"text": "sind",
+"start": 0.24,
+"end": 0.48
+},
+{
+"text": "2",
+"start": 0.48,
+"end": 0.74
+},
+{
+"text": "Versionen",
+"start": 0.74,
+"end": 1.24
+},
+{
+"text": "von",
+"start": 1.24,
+"end": 1.46
+},
+{
+"text": "dir,",
+"start": 1.46,
+"end": 1.68
+},
+{
+"text": "beide",
+"start": 1.934,
+"end": 2.474
+},
+{
+"text": "Ende",
+"start": 2.474,
+"end": 2.814
+},
+{
+"text": "2027.",
+"start": 2.814,
+"end": 3.574
+},
+{
+"text": "Links",
+"start": 4.034,
+"end": 4.634
+},
+{
+"text": "hast",
+"start": 4.634,
+"end": 4.874
+},
+{
+"text": "du",
+"start": 4.874,
+"end": 4.994
+},
+{
+"text": "weitergemacht",
+"start": 4.994,
+"end": 5.554
+},
+{
+"text": "wie",
+"start": 5.554,
+"end": 5.674
+},
+{
+"text": "bisher,",
+"start": 5.674,
+"end": 5.974
+},
+{
+"text": "und",
+"start": 6.286,
+"end": 6.606
+},
+{
+"text": "rechts",
+"start": 6.606,
+"end": 7.046
+},
+{
+"text": "hast",
+"start": 7.046,
+"end": 7.286
+},
+{
+"text": "du",
+"start": 7.286,
+"end": 7.426
+},
+{
+"text": "dir",
+"start": 7.426,
+"end": 7.506
+},
+{
+"text": "neben",
+"start": 7.506,
+"end": 7.866
+},
+{
+"text": "deinem",
+"start": 7.866,
+"end": 8.186
+},
+{
+"text": "Job",
+"start": 8.186,
+"end": 8.386
+},
+{
+"text": "ein",
+"start": 8.386,
+"end": 8.586
+},
+{
+"text": "zweites",
+"start": 8.586,
+"end": 8.986
+},
+{
+"text": "Standbein",
+"start": 8.986,
+"end": 9.406
+},
+{
+"text": "aufgebaut.",
+"start": 9.406,
+"end": 9.846
+},
+{
+"text": "Links",
+"start": 10.006,
+"end": 10.506
+},
+{
+"text": "ist",
+"start": 10.506,
+"end": 10.726
+},
+{
+"text": "das",
+"start": 10.726,
+"end": 10.886
+},
+{
+"text": "Gehalt",
+"start": 10.886,
+"end": 11.226
+},
+{
+"text": "dasselbe",
+"start": 11.226,
+"end": 11.706
+},
+{
+"text": "geblieben,",
+"start": 11.706,
+"end": 12.126
+},
+{
+"text": "aber",
+"start": 12.306,
+"end": 12.446
+},
+{
+"text": "die",
+"start": 12.446,
+"end": 12.566
+},
+{
+"text": "Kosten",
+"start": 12.566,
+"end": 12.946
+},
+{
+"text": "sind",
+"start": 12.946,
+"end": 13.146
+},
+{
+"text": "höher",
+"start": 13.146,
+"end": 13.446
+},
+{
+"text": "und",
+"start": 13.562,
+"end": 13.782
+},
+{
+"text": "der",
+"start": 13.782,
+"end": 13.882
+},
+{
+"text": "Stress",
+"start": 13.882,
+"end": 14.222
+},
+{
+"text": "ist",
+"start": 14.222,
+"end": 14.422
+},
+{
+"text": "mehr",
+"start": 14.422,
+"end": 14.622
+},
+{
+"text": "geworden.",
+"start": 14.622,
+"end": 15.002
+},
+{
+"text": "Und",
+"start": 15.118,
+"end": 15.518
+},
+{
+"text": "dazu",
+"start": 15.518,
+"end": 15.778
+},
+{
+"text": "kommt",
+"start": 15.778,
+"end": 16.018
+},
+{
+"text": "die",
+"start": 16.018,
+"end": 16.178
+},
+{
+"text": "ständige",
+"start": 16.178,
+"end": 16.678
+},
+{
+"text": "Angst,",
+"start": 16.678,
+"end": 16.978
+},
+{
+"text": "den",
+"start": 17.098,
+"end": 17.178
+},
+{
+"text": "Job",
+"start": 17.178,
+"end": 17.398
+},
+{
+"text": "durch",
+"start": 17.398,
+"end": 17.558
+},
+{
+"text": "KI",
+"start": 17.558,
+"end": 17.818
+},
+{
+"text": "zu",
+"start": 17.818,
+"end": 17.998
+},
+{
+"text": "verlieren.",
+"start": 17.998,
+"end": 18.438
+},
+{
+"text": "Rechts",
+"start": 18.578,
+"end": 19.018
+},
+{
+"text": "bist",
+"start": 19.018,
+"end": 19.358
+},
+{
+"text": "du",
+"start": 19.358,
+"end": 19.498
+},
+{
+"text": "auch",
+"start": 19.498,
+"end": 19.758
+},
+{
+"text": "noch",
+"start": 19.758,
+"end": 19.918
+},
+{
+"text": "angestellt,",
+"start": 19.918,
+"end": 20.498
+},
+{
+"text": "aber",
+"start": 20.658,
+"end": 20.878
+},
+{
+"text": "du",
+"start": 20.878,
+"end": 20.978
+},
+{
+"text": "schläfst",
+"start": 20.978,
+"end": 21.298
+},
+{
+"text": "ruhiger,",
+"start": 21.298,
+"end": 21.738
+},
+{
+"text": "weil",
+"start": 21.87,
+"end": 22.17
+},
+{
+"text": "nicht",
+"start": 22.17,
+"end": 22.43
+},
+{
+"text": "mehr",
+"start": 22.43,
+"end": 22.59
+},
+{
+"text": "alles",
+"start": 22.59,
+"end": 22.91
+},
+{
+"text": "an",
+"start": 22.91,
+"end": 23.13
+},
+{
+"text": "einem",
+"start": 23.13,
+"end": 23.43
+},
+{
+"text": "einzigen",
+"start": 23.43,
+"end": 23.97
+},
+{
+"text": "Gehalt",
+"start": 23.97,
+"end": 24.29
+},
+{
+"text": "hängt.",
+"start": 24.29,
+"end": 24.63
+},
+{
+"text": "Und",
+"start": 24.77,
+"end": 24.97
+},
+{
+"text": "das",
+"start": 24.97,
+"end": 25.13
+},
+{
+"text": "kann",
+"start": 25.13,
+"end": 25.31
+},
+{
+"text": "wirklich",
+"start": 25.31,
+"end": 25.55
+},
+{
+"text": "Realität",
+"start": 25.55,
+"end": 26.11
+},
+{
+"text": "werden,",
+"start": 26.11,
+"end": 26.43
+},
+{
+"text": "nämlich",
+"start": 26.67,
+"end": 26.83
+},
+{
+"text": "durch",
+"start": 26.83,
+"end": 26.99
+},
+{
+"text": "das",
+"start": 26.99,
+"end": 27.19
+},
+{
+"text": "Schreiben",
+"start": 27.19,
+"end": 27.59
+},
+{
+"text": "von",
+"start": 27.59,
+"end": 27.77
+},
+{
+"text": "Texten",
+"start": 27.77,
+"end": 28.11
+},
+{
+"text": "für",
+"start": 28.11,
+"end": 28.23
+},
+{
+"text": "Unternehmen.",
+"start": 28.23,
+"end": 28.67
+},
+{
+"text": "Ein",
+"start": 28.858,
+"end": 29.158
+},
+{
+"text": "Hotel",
+"start": 29.158,
+"end": 29.458
+},
+{
+"text": "braucht",
+"start": 29.458,
+"end": 29.798
+},
+{
+"text": "zum",
+"start": 29.798,
+"end": 29.938
+},
+{
+"text": "Beispiel",
+"start": 29.938,
+"end": 30.138
+},
+{
+"text": "Texte",
+"start": 30.138,
+"end": 30.538
+},
+{
+"text": "für",
+"start": 30.538,
+"end": 30.638
+},
+{
+"text": "seine",
+"start": 30.638,
+"end": 30.838
+},
+{
+"text": "Website,",
+"start": 30.838,
+"end": 31.398
+},
+{
+"text": "damit",
+"start": 31.498,
+"end": 31.638
+},
+{
+"text": "mehr",
+"start": 31.638,
+"end": 31.978
+},
+{
+"text": "Gäste",
+"start": 31.978,
+"end": 32.298
+},
+{
+"text": "buchen.",
+"start": 32.298,
+"end": 32.618
+},
+{
+"text": "Ausgerechnet",
+"start": 33.018,
+"end": 33.618
+},
+{
+"text": "hier",
+"start": 33.618,
+"end": 33.898
+},
+{
+"text": "kommt",
+"start": 33.898,
+"end": 34.138
+},
+{
+"text": "die",
+"start": 34.138,
+"end": 34.258
+},
+{
+"text": "KI",
+"start": 34.258,
+"end": 34.538
+},
+{
+"text": "nicht",
+"start": 34.538,
+"end": 34.898
+},
+{
+"text": "hinterher,",
+"start": 34.898,
+"end": 35.518
+},
+{
+"text": "weil",
+"start": 35.518,
+"end": 35.902
+},
+{
+"text": "gute",
+"start": 35.902,
+"end": 36.142
+},
+{
+"text": "Texte",
+"start": 36.142,
+"end": 36.642
+},
+{
+"text": "ein",
+"start": 36.642,
+"end": 36.762
+},
+{
+"text": "Gefühl",
+"start": 36.762,
+"end": 37.102
+},
+{
+"text": "für",
+"start": 37.102,
+"end": 37.302
+},
+{
+"text": "Menschen",
+"start": 37.302,
+"end": 37.622
+},
+{
+"text": "brauchen.",
+"start": 37.622,
+"end": 38.062
+},
+{
+"text": "Du",
+"start": 38.062,
+"end": 38.534
+},
+{
+"text": "brauchst",
+"start": 38.534,
+"end": 38.894
+},
+{
+"text": "dafür",
+"start": 38.894,
+"end": 39.054
+},
+{
+"text": "kein",
+"start": 39.054,
+"end": 39.334
+},
+{
+"text": "Startkapital,",
+"start": 39.334,
+"end": 40.114
+},
+{
+"text": "nur",
+"start": 40.394,
+"end": 40.514
+},
+{
+"text": "1",
+"start": 40.514,
+"end": 40.874
+},
+{
+"text": "Stunde",
+"start": 40.874,
+"end": 41.094
+},
+{
+"text": "am",
+"start": 41.094,
+"end": 41.294
+},
+{
+"text": "Tag.",
+"start": 41.294,
+"end": 41.614
+},
+{
+"text": "Und",
+"start": 41.774,
+"end": 41.954
+},
+{
+"text": "deine",
+"start": 41.954,
+"end": 42.114
+},
+{
+"text": "ersten",
+"start": 42.114,
+"end": 42.374
+},
+{
+"text": "Aufträge",
+"start": 42.374,
+"end": 42.954
+},
+{
+"text": "kommen",
+"start": 42.954,
+"end": 43.174
+},
+{
+"text": "über",
+"start": 43.174,
+"end": 43.354
+},
+{
+"text": "mein",
+"start": 43.354,
+"end": 43.594
+},
+{
+"text": "Netzwerk.",
+"start": 43.594,
+"end": 44.154
+},
+{
+"text": "Welche",
+"start": 44.314,
+"end": 44.594
+},
+{
+"text": "Version",
+"start": 44.594,
+"end": 44.914
+},
+{
+"text": "du",
+"start": 44.914,
+"end": 45.134
+},
+{
+"text": "wirst,",
+"start": 45.33,
+"end": 45.61
+},
+{
+"text": "entscheidest",
+"start": 45.83,
+"end": 46.25
+},
+{
+"text": "du.",
+"start": 46.25,
+"end": 46.41
+},
+{
+"text": "Wenn",
+"start": 46.51,
+"end": 46.81
+},
+{
+"text": "Deutsch",
+"start": 46.81,
+"end": 47.07
+},
+{
+"text": "deine",
+"start": 47.07,
+"end": 47.29
+},
+{
+"text": "Muttersprache",
+"start": 47.29,
+"end": 48.01
+},
+{
+"text": "ist,",
+"start": 48.01,
+"end": 48.23
+},
+{
+"text": "tipp",
+"start": 48.39,
+"end": 48.57
+},
+{
+"text": "jetzt",
+"start": 48.57,
+"end": 48.85
+},
+{
+"text": "auf",
+"start": 48.85,
+"end": 49.07
+},
+{
+"text": "dieses",
+"start": 49.07,
+"end": 49.33
+},
+{
+"text": "Video",
+"start": 49.33,
+"end": 49.71
+},
+{
+"text": "oder",
+"start": 49.71,
+"end": 50.11
+},
+{
+"text": "auf",
+"start": 50.11,
+"end": 50.31
+},
+{
+"text": "den",
+"start": 50.31,
+"end": 50.43
+},
+{
+"text": "Button",
+"start": 50.43,
+"end": 50.67
+},
+{
+"text": "darunter",
+"start": 50.67,
+"end": 51.13
+},
+{
+"text": "und",
+"start": 51.13,
+"end": 51.45
+},
+{
+"text": "hol",
+"start": 51.45,
+"end": 51.59
+},
+{
+"text": "dir",
+"start": 51.59,
+"end": 51.71
+},
+{
+"text": "meinen",
+"start": 51.71,
+"end": 51.89
+},
+{
+"text": "Schritt-für-Schritt-Plan",
+"start": 51.89,
+"end": 52.17
+},
+{
+"text": "für",
+"start": 52.17,
+"end": 52.31
+},
+{
+"text": "dein",
+"start": 53.17,
+"end": 53.35
+},
+{
+"text": "zweites",
+"start": 53.35,
+"end": 53.73
+},
+{
+"text": "Standbein.",
+"start": 53.806,
+"end": 54.346
+},
+{
+"text": "Und",
+"start": 54.486,
+"end": 54.766
+},
+{
+"text": "Ende",
+"start": 54.766,
+"end": 54.966
+},
+{
+"text": "2027",
+"start": 54.966,
+"end": 55.806
+},
+{
+"text": "blickst",
+"start": 55.806,
+"end": 56.546
+},
+{
+"text": "du",
+"start": 56.546,
+"end": 56.626
+},
+{
+"text": "auf",
+"start": 56.626,
+"end": 56.746
+},
+{
+"text": "den",
+"start": 56.746,
+"end": 56.866
+},
+{
+"text": "heutigen",
+"start": 56.866,
+"end": 57.226
+},
+{
+"text": "Tag",
+"start": 57.226,
+"end": 57.406
+},
+{
+"text": "zurück",
+"start": 57.406,
+"end": 57.726
+},
+{
+"text": "und",
+"start": 57.726,
+"end": 58.126
+},
+{
+"text": "freust",
+"start": 58.126,
+"end": 58.526
+},
+{
+"text": "dich,",
+"start": 58.526,
+"end": 58.706
+},
+{
+"text": "dass",
+"start": 58.786,
+"end": 58.866
+},
+{
+"text": "du",
+"start": 58.866,
+"end": 58.986
+},
+{
+"text": "einfach",
+"start": 58.986,
+"end": 59.326
+},
+{
+"text": "mal",
+"start": 59.326,
+"end": 59.486
+},
+{
+"text": "begonnen",
+"start": 59.486,
+"end": 59.826
+},
+{
+"text": "hast.",
+"start": 59.826,
+"end": 60.086
+}
+]

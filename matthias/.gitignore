@@ -1,0 +1,14 @@
+node_modules
+build
+build-*
+out
+data/raw
+data/work
+.hyperframes
+*.log
+assets/media
+__pycache__
+# client files stay local
+briefing/
+assets/paket/
+assets/paket_proxy/

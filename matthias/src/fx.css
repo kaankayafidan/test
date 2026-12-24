@@ -1,0 +1,4 @@
+/* Shared scene styles (injected into every scene). */
+.fx-abs { position: absolute; left: 0; top: 0; }
+.fx-stroke { stroke-dasharray: 1; stroke-dashoffset: 1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.fx-wave { position: absolute; border-radius: 50%; border: 10px solid #FFFFFF; opacity: 0; }

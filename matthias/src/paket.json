@@ -1,0 +1,1542 @@
+{
+"A1-01": {
+"name": "kork-hintergrund",
+"size": [
+1080,
+1920
+]
+},
+"A1-02": {
+"name": "wand-voller-namensschilder",
+"size": [
+1080,
+1920
+]
+},
+"A1-03": {
+"name": "licht-nur-auf-schildern",
+"size": [
+1800,
+2400
+]
+},
+"A1-04": {
+"name": "hook-text-noch-5-plaetze",
+"size": [
+960,
+140
+]
+},
+"A1-05": {
+"name": "namensschild-leer",
+"size": [
+220,
+290
+]
+},
+"A1-06": {
+"name": "namensschild-du-frage",
+"size": [
+220,
+290
+]
+},
+"A1-07": {
+"name": "namensschild-du-ausruf",
+"size": [
+220,
+290
+]
+},
+"A1-08": {
+"name": "reisszwecke-rot",
+"size": [
+64,
+64
+]
+},
+"A1-09": {
+"name": "reisszwecke-blau",
+"size": [
+64,
+64
+]
+},
+"A1-10": {
+"name": "reisszwecke-gelb",
+"size": [
+64,
+64
+]
+},
+"A1-11": {
+"name": "zettel-2027",
+"size": [
+300,
+200
+]
+},
+"A1-12": {
+"name": "karte-job",
+"size": [
+380,
+250
+]
+},
+"A1-13": {
+"name": "karte-zweites-standbein",
+"size": [
+520,
+250
+]
+},
+"A1-14": {
+"name": "zettel-verkaufen",
+"size": [
+520,
+220
+]
+},
+"A1-15": {
+"name": "zettel-schnell-reich",
+"size": [
+560,
+220
+]
+},
+"A1-16": {
+"name": "zettel-schnell-reich-zerknuellt",
+"size": [
+300,
+280
+]
+},
+"A1-17": {
+"name": "zettel-stellenanzeige",
+"size": [
+600,
+330
+]
+},
+"A1-18": {
+"name": "blatt-gross-leer",
+"size": [
+640,
+460
+]
+},
+"A1-19": {
+"name": "schrift-texte-fuer-unternehmen",
+"size": [
+640,
+270
+]
+},
+"A1-20": {
+"name": "stift-schwarz",
+"size": [
+280,
+280
+]
+},
+"A1-21": {
+"name": "stift-rot",
+"size": [
+280,
+280
+]
+},
+"A1-22": {
+"name": "firmenkarte-hotel",
+"size": [
+310,
+250
+]
+},
+"A1-23": {
+"name": "firmenkarte-praxis",
+"size": [
+310,
+250
+]
+},
+"A1-24": {
+"name": "firmenkarte-onlineshop",
+"size": [
+310,
+250
+]
+},
+"A1-25": {
+"name": "firmenkarte-handwerker",
+"size": [
+310,
+250
+]
+},
+"A1-26": {
+"name": "textblatt-grau",
+"size": [
+260,
+350
+]
+},
+"A1-27": {
+"name": "einkreisung-rot-klein",
+"size": [
+260,
+80
+]
+},
+"A1-28": {
+"name": "blatt-farbig-handgeschrieben",
+"size": [
+380,
+470
+]
+},
+"A1-29": {
+"name": "faden-blau-kurz",
+"size": [
+520,
+90
+]
+},
+"A1-30": {
+"name": "faden-blau-lang",
+"size": [
+940,
+110
+]
+},
+"A1-31": {
+"name": "gesicht-1-schaut",
+"size": [
+170,
+170
+]
+},
+"A1-32": {
+"name": "gesicht-2-schaut",
+"size": [
+170,
+170
+]
+},
+"A1-33": {
+"name": "gesicht-3-schaut",
+"size": [
+170,
+170
+]
+},
+"A1-34": {
+"name": "gesicht-1-dreht-weg",
+"size": [
+170,
+170
+]
+},
+"A1-35": {
+"name": "gesicht-2-dreht-weg",
+"size": [
+170,
+170
+]
+},
+"A1-36": {
+"name": "gesicht-3-dreht-weg",
+"size": [
+170,
+170
+]
+},
+"A1-37": {
+"name": "polaroid-jens",
+"size": [
+360,
+470
+]
+},
+"A1-38": {
+"name": "polaroid-julia-iris",
+"size": [
+360,
+470
+]
+},
+"A1-39": {
+"name": "polaroid-jens-fotofeld",
+"size": [
+360,
+470
+]
+},
+"A1-40": {
+"name": "polaroid-julia-iris-fotofeld",
+"size": [
+360,
+470
+]
+},
+"A1-41": {
+"name": "polaroid-matthias-fotofeld",
+"size": [
+360,
+470
+]
+},
+"A1-42": {
+"name": "balken-job",
+"size": [
+190,
+300
+]
+},
+"A1-43": {
+"name": "balken-texte",
+"size": [
+190,
+520
+]
+},
+"A1-44": {
+"name": "pfeil-hoch-mit-smiley",
+"size": [
+240,
+330
+]
+},
+"A1-45": {
+"name": "hand-raeumt-weg",
+"size": [
+1100,
+290
+]
+},
+"A1-46": {
+"name": "lupe",
+"size": [
+260,
+260
+]
+},
+"A1-47": {
+"name": "strich-rot",
+"size": [
+480,
+70
+]
+},
+"A1-48": {
+"name": "x-rot",
+"size": [
+340,
+340
+]
+},
+"A1-49": {
+"name": "anfrage-zettel-gelb",
+"size": [
+240,
+150
+]
+},
+"A1-50": {
+"name": "anfrage-zettel-weiss",
+"size": [
+240,
+150
+]
+},
+"A1-51": {
+"name": "anfrage-zettel-blau",
+"size": [
+240,
+150
+]
+},
+"A1-52": {
+"name": "checkliste",
+"size": [
+680,
+320
+]
+},
+"A1-53": {
+"name": "haken-gruen",
+"size": [
+110,
+110
+]
+},
+"A1-54": {
+"name": "karte-mehr-dazu",
+"size": [
+400,
+290
+]
+},
+"A1-55": {
+"name": "finger-tippt",
+"size": [
+240,
+400
+]
+},
+"A1-56": {
+"name": "blatt-dein-plan",
+"size": [
+300,
+380
+]
+},
+"A1-57": {
+"name": "einkreisung-rot-gross",
+"size": [
+380,
+260
+]
+},
+"A2-01": {
+"name": "hintergrund-papier",
+"size": [
+1080,
+1920
+]
+},
+"A2-02": {
+"name": "hook-text-sprechblase",
+"size": [
+940,
+150
+]
+},
+"A2-03": {
+"name": "gesicht-links-grau",
+"size": [
+1080,
+1350
+]
+},
+"A2-04": {
+"name": "gesicht-rechts-farbe",
+"size": [
+1080,
+1350
+]
+},
+"A2-05": {
+"name": "gesicht-links-farbe",
+"size": [
+1080,
+1350
+]
+},
+"A2-06": {
+"name": "gesicht-rechts-grau",
+"size": [
+1080,
+1350
+]
+},
+"A2-07": {
+"name": "auge-links-grau-muede",
+"size": [
+1080,
+1350
+]
+},
+"A2-08": {
+"name": "auge-links-grau-halb-zu",
+"size": [
+1080,
+1350
+]
+},
+"A2-09": {
+"name": "auge-links-grau-zu",
+"size": [
+1080,
+1350
+]
+},
+"A2-10": {
+"name": "auge-rechts-farbe-offen",
+"size": [
+1080,
+1350
+]
+},
+"A2-11": {
+"name": "auge-rechts-farbe-entspannt-zu",
+"size": [
+1080,
+1350
+]
+},
+"A2-12": {
+"name": "auge-rechts-farbe-zwinkern",
+"size": [
+1080,
+1350
+]
+},
+"A2-13": {
+"name": "auge-rechts-farbe-liest",
+"size": [
+1080,
+1350
+]
+},
+"A2-14": {
+"name": "auge-links-farbe-offen",
+"size": [
+1080,
+1350
+]
+},
+"A2-15": {
+"name": "braue-links-grau-haengend",
+"size": [
+1080,
+1350
+]
+},
+"A2-16": {
+"name": "braue-rechts-farbe-neutral",
+"size": [
+1080,
+1350
+]
+},
+"A2-17": {
+"name": "braue-rechts-farbe-hoch",
+"size": [
+1080,
+1350
+]
+},
+"A2-18": {
+"name": "braue-links-farbe-neutral",
+"size": [
+1080,
+1350
+]
+},
+"A2-19": {
+"name": "mund-links-grau-gerade",
+"size": [
+1080,
+1350
+]
+},
+"A2-20": {
+"name": "mund-links-grau-unten",
+"size": [
+1080,
+1350
+]
+},
+"A2-21": {
+"name": "mund-links-grau-gaehnen",
+"size": [
+1080,
+1350
+]
+},
+"A2-22": {
+"name": "mund-rechts-farbe-laecheln",
+"size": [
+1080,
+1350
+]
+},
+"A2-23": {
+"name": "mund-rechts-farbe-breit",
+"size": [
+1080,
+1350
+]
+},
+"A2-24": {
+"name": "mund-links-farbe-laecheln",
+"size": [
+1080,
+1350
+]
+},
+"A2-25": {
+"name": "mund-links-farbe-breit",
+"size": [
+1080,
+1350
+]
+},
+"A2-26": {
+"name": "papier-1-ecke",
+"size": [
+1080,
+1350
+]
+},
+"A2-27": {
+"name": "papier-2-auge-frei",
+"size": [
+1080,
+1350
+]
+},
+"A2-28": {
+"name": "papier-fetzen-oben",
+"size": [
+1080,
+1350
+]
+},
+"A2-29": {
+"name": "hand-reisst",
+"size": [
+900,
+300
+]
+},
+"A2-30": {
+"name": "trennlinie",
+"size": [
+1080,
+1350
+]
+},
+"A2-31": {
+"name": "trennlinie-leuchtend",
+"size": [
+1080,
+1350
+]
+},
+"A2-32": {
+"name": "kalender-dezember-2027",
+"size": [
+260,
+290
+]
+},
+"A2-33": {
+"name": "kalender-heute",
+"size": [
+260,
+290
+]
+},
+"A2-34": {
+"name": "notiz-gehalt-gleich",
+"size": [
+546,
+124
+]
+},
+"A2-35": {
+"name": "notiz-kosten-hoeher",
+"size": [
+512,
+124
+]
+},
+"A2-36": {
+"name": "notiz-stress-mehr",
+"size": [
+478,
+124
+]
+},
+"A2-37": {
+"name": "notiz-job",
+"size": [
+172,
+124
+]
+},
+"A2-38": {
+"name": "notiz-texte",
+"size": [
+240,
+124
+]
+},
+"A2-39": {
+"name": "notiz-kein-startkapital",
+"size": [
+648,
+124
+]
+},
+"A2-40": {
+"name": "notiz-1-stunde-am-tag",
+"size": [
+580,
+124
+]
+},
+"A2-41": {
+"name": "kritzelwolke",
+"size": [
+420,
+240
+]
+},
+"A2-42": {
+"name": "buerostuhl",
+"size": [
+260,
+360
+]
+},
+"A2-43": {
+"name": "roboter-sitzt-auf-stuhl",
+"size": [
+260,
+360
+]
+},
+"A2-44": {
+"name": "roboter-laeuft",
+"size": [
+300,
+330
+]
+},
+"A2-45": {
+"name": "roboter-schnauft",
+"size": [
+300,
+330
+]
+},
+"A2-46": {
+"name": "laptop",
+"size": [
+560,
+390
+]
+},
+"A2-47": {
+"name": "schrift-texte-fuer-unternehmen",
+"size": [
+420,
+260
+]
+},
+"A2-48": {
+"name": "hotel-dunkel",
+"size": [
+400,
+410
+]
+},
+"A2-49": {
+"name": "hotel-hell",
+"size": [
+400,
+410
+]
+},
+"A2-50": {
+"name": "website-leer",
+"size": [
+640,
+410
+]
+},
+"A2-51": {
+"name": "website-mit-text",
+"size": [
+640,
+410
+]
+},
+"A2-52": {
+"name": "stift",
+"size": [
+150,
+330
+]
+},
+"A2-53": {
+"name": "herz",
+"size": [
+150,
+140
+]
+},
+"A2-54": {
+"name": "mond",
+"size": [
+170,
+170
+]
+},
+"A2-55": {
+"name": "uhr",
+"size": [
+200,
+200
+]
+},
+"A2-56": {
+"name": "uhr-minutenzeiger",
+"size": [
+200,
+200
+]
+},
+"A2-57": {
+"name": "sprechblase-neue-anfrage",
+"size": [
+360,
+160
+]
+},
+"A2-58": {
+"name": "finger-tippt",
+"size": [
+290,
+450
+]
+},
+"A2-59": {
+"name": "wellen",
+"size": [
+320,
+320
+]
+},
+"A2-60": {
+"name": "mehr-dazu-handschrift",
+"size": [
+430,
+250
+]
+},
+"A3-01": {
+"name": "hook-text",
+"size": [
+980,
+130
+]
+},
+"A3-02": {
+"name": "schalter-mehr-dazu",
+"size": [
+340,
+480
+]
+},
+"A3-03": {
+"name": "pfeil-nach-unten",
+"size": [
+90,
+110
+]
+},
+"A3-04": {
+"name": "schild-miete",
+"size": [
+400,
+200
+]
+},
+"A3-05": {
+"name": "schild-auto",
+"size": [
+400,
+200
+]
+},
+"A3-06": {
+"name": "schild-urlaub",
+"size": [
+400,
+200
+]
+},
+"A3-07": {
+"name": "anhaenger-dein-gehalt",
+"size": [
+520,
+220
+]
+},
+"A3-08": {
+"name": "anhaenger-texte",
+"size": [
+520,
+220
+]
+},
+"A3-09": {
+"name": "schalter-aufschrift",
+"size": [
+320,
+130
+]
+},
+"A3-10": {
+"name": "anhaenger-1",
+"size": [
+220,
+220
+]
+},
+"A3-11": {
+"name": "anhaenger-2",
+"size": [
+220,
+220
+]
+},
+"A3-12": {
+"name": "anhaenger-3",
+"size": [
+220,
+220
+]
+},
+"A3-13": {
+"name": "blatt-kuendigung",
+"size": [
+744,
+1052
+]
+},
+"A3-14": {
+"name": "onlineshop-vorschau",
+"size": [
+1200,
+750
+]
+},
+"A3-15": {
+"name": "referenz-aufbau-totale",
+"size": [
+1080,
+1920
+]
+},
+"A4-01": {
+"name": "hook-text",
+"size": [
+940,
+140
+]
+},
+"A4-02": {
+"name": "stempel-gebucht",
+"size": [
+460,
+230
+]
+},
+"A4-03": {
+"name": "stempel-jetzt-entdecken",
+"size": [
+720,
+190
+]
+},
+"A4-04": {
+"name": "reiseanzeige",
+"size": [
+1230,
+880
+]
+},
+"A4-05": {
+"name": "liste-mit-klebezettel",
+"size": [
+900,
+650
+]
+},
+"A4-06": {
+"name": "blatt-schritt-fuer-schritt",
+"size": [
+650,
+470
+]
+},
+"A4-07": {
+"name": "zettel-mehr-dazu",
+"size": [
+330,
+330
+]
+},
+"A4-08": {
+"name": "liste-am-schluss",
+"size": [
+900,
+650
+]
+},
+"A4-09": {
+"name": "referenz-aufbau-von-oben",
+"size": [
+1080,
+1920
+]
+},
+"A4-10": {
+"name": "ebene-roter-strich-zeile-1",
+"size": [
+900,
+650
+]
+},
+"A4-11": {
+"name": "ebene-roter-strich-zeile-2",
+"size": [
+900,
+650
+]
+},
+"A4-12": {
+"name": "ebene-haken-bleistift",
+"size": [
+900,
+650
+]
+},
+"A4-13": {
+"name": "ebene-texte-schreiben",
+"size": [
+900,
+650
+]
+},
+"A4-14": {
+"name": "ebene-gruener-kreis",
+"size": [
+900,
+650
+]
+},
+"A4-15": {
+"name": "ebene-1-stunde-am-tag",
+"size": [
+900,
+650
+]
+},
+"A4-16": {
+"name": "ebene-ueberschrift-7-tage",
+"size": [
+1230,
+880
+]
+},
+"A4-17": {
+"name": "ebene-eigener-satz",
+"size": [
+560,
+330
+]
+},
+"A4-18": {
+"name": "ebene-haken-muttersprache",
+"size": [
+650,
+470
+]
+},
+"A4-19": {
+"name": "ebene-job-plus-texte",
+"size": [
+650,
+470
+]
+},
+"A5-01": {
+"name": "himmel",
+"size": [
+1080,
+1920
+]
+},
+"A5-02": {
+"name": "daecher-hinten",
+"size": [
+2160,
+520
+]
+},
+"A5-03": {
+"name": "gehweg",
+"size": [
+3240,
+940
+]
+},
+"A5-04": {
+"name": "stadt-boden",
+"size": [
+1080,
+1920
+]
+},
+"A5-05": {
+"name": "laden-fitnessstudio",
+"size": [
+540,
+780
+]
+},
+"A5-06": {
+"name": "laden-rot-fuer-m",
+"size": [
+540,
+780
+]
+},
+"A5-07": {
+"name": "laden-optiker",
+"size": [
+540,
+780
+]
+},
+"A5-08": {
+"name": "laden-baeckerei",
+"size": [
+540,
+780
+]
+},
+"A5-09": {
+"name": "laden-blumen",
+"size": [
+540,
+780
+]
+},
+"A5-10": {
+"name": "laden-buecher",
+"size": [
+540,
+780
+]
+},
+"A5-11": {
+"name": "laden-cafe",
+"size": [
+540,
+780
+]
+},
+"A5-12": {
+"name": "laden-reisebuero",
+"size": [
+540,
+780
+]
+},
+"A5-13": {
+"name": "schild-fitnessstudio",
+"size": [
+470,
+150
+]
+},
+"A5-14": {
+"name": "schild-rot-fuer-m",
+"size": [
+470,
+150
+]
+},
+"A5-15": {
+"name": "schild-optiker",
+"size": [
+470,
+150
+]
+},
+"A5-16": {
+"name": "schild-baeckerei",
+"size": [
+470,
+150
+]
+},
+"A5-17": {
+"name": "schild-blumen",
+"size": [
+470,
+150
+]
+},
+"A5-18": {
+"name": "schild-buecher",
+"size": [
+470,
+150
+]
+},
+"A5-19": {
+"name": "schild-cafe",
+"size": [
+470,
+150
+]
+},
+"A5-20": {
+"name": "schild-reisebuero",
+"size": [
+470,
+150
+]
+},
+"A5-21": {
+"name": "platz-fuer-goldenes-m",
+"size": [
+320,
+290
+]
+},
+"A5-22": {
+"name": "schriftzug-im-lovin-it",
+"size": [
+460,
+150
+]
+},
+"A5-23": {
+"name": "brille-gross",
+"size": [
+400,
+215
+]
+},
+"A5-24": {
+"name": "frau-verschraenkt-vorher",
+"size": [
+700,
+1420
+]
+},
+"A5-25": {
+"name": "frau-skeptisch",
+"size": [
+700,
+1420
+]
+},
+"A5-26": {
+"name": "frau-kopfschuetteln-links",
+"size": [
+700,
+1420
+]
+},
+"A5-27": {
+"name": "frau-kopfschuetteln-rechts",
+"size": [
+700,
+1420
+]
+},
+"A5-28": {
+"name": "frau-neutral",
+"size": [
+700,
+1420
+]
+},
+"A5-29": {
+"name": "frau-herzlich-winkt",
+"size": [
+700,
+1420
+]
+},
+"A5-30": {
+"name": "blatt-texte-schreiben-mit-hand",
+"size": [
+600,
+480
+]
+},
+"A5-31": {
+"name": "passant-01-sporttasche",
+"size": [
+230,
+440
+]
+},
+"A5-32": {
+"name": "passant-02-sporttasche",
+"size": [
+230,
+440
+]
+},
+"A5-33": {
+"name": "passant-03-sporttasche",
+"size": [
+230,
+440
+]
+},
+"A5-34": {
+"name": "passant-04-sporttasche",
+"size": [
+230,
+440
+]
+},
+"A5-35": {
+"name": "passant-05-sporttasche",
+"size": [
+230,
+440
+]
+},
+"A5-36": {
+"name": "passant-06",
+"size": [
+230,
+440
+]
+},
+"A5-37": {
+"name": "passant-07",
+"size": [
+230,
+440
+]
+},
+"A5-38": {
+"name": "passant-08",
+"size": [
+230,
+440
+]
+},
+"A5-39": {
+"name": "passant-09-ratlos",
+"size": [
+230,
+440
+]
+},
+"A5-40": {
+"name": "passant-10-ratlos",
+"size": [
+230,
+440
+]
+},
+"A5-41": {
+"name": "kunde",
+"size": [
+230,
+440
+]
+},
+"A5-42": {
+"name": "matthias-papierfigur",
+"size": [
+300,
+540
+]
+},
+"A5-43": {
+"name": "schueler-1",
+"size": [
+230,
+440
+]
+},
+"A5-44": {
+"name": "schueler-2",
+"size": [
+230,
+440
+]
+},
+"A5-45": {
+"name": "schueler-3",
+"size": [
+230,
+440
+]
+},
+"A5-46": {
+"name": "umschlag-klein",
+"size": [
+190,
+150
+]
+},
+"A5-47": {
+"name": "umschlag-sehtest",
+"size": [
+500,
+360
+]
+},
+"A5-48": {
+"name": "umschlag-offen-auftrag",
+"size": [
+360,
+400
+]
+},
+"A5-49": {
+"name": "umschlag-stapel",
+"size": [
+340,
+960
+]
+},
+"A5-50": {
+"name": "obergeschoss-du-dunkel",
+"size": [
+540,
+440
+]
+},
+"A5-51": {
+"name": "obergeschoss-du-licht",
+"size": [
+540,
+440
+]
+},
+"A5-52": {
+"name": "schild-dein-zweites-standbein",
+"size": [
+460,
+200
+]
+},
+"A5-53": {
+"name": "schild-2026",
+"size": [
+290,
+180
+]
+},
+"A5-54": {
+"name": "hook-text-wer-zahlt-denn-dafuer",
+"size": [
+920,
+170
+]
+},
+"A5-55": {
+"name": "ladenschild-mehr-dazu",
+"size": [
+460,
+360
+]
+},
+"A5-56": {
+"name": "finger-gross",
+"size": [
+420,
+600
+]
+},
+"A5-57": {
+"name": "wellen",
+"size": [
+560,
+560
+]
+},
+"A5-58": {
+"name": "linie-gestrichelt-gerade",
+"size": [
+640,
+50
+]
+},
+"A5-59": {
+"name": "linie-gestrichelt-bogen",
+"size": [
+640,
+320
+]
+},
+"A5-60": {
+"name": "strassenuhr-6-uhr",
+"size": [
+240,
+700
+]
+},
+"A5-61": {
+"name": "strassenuhr-7-uhr",
+"size": [
+240,
+700
+]
+},
+"A5-62": {
+"name": "schild-leuchten",
+"size": [
+640,
+330
+]
+},
+"A5-63": {
+"name": "leuchten-rund",
+"size": [
+620,
+620
+]
+},
+"A5-64": {
+"name": "reihe-onlineshops-leer",
+"size": [
+1080,
+220
+]
+},
+"A5-65": {
+"name": "reihe-onlineshops-text",
+"size": [
+1080,
+220
+]
+},
+"A5-66": {
+"name": "reihe-bueros-leer",
+"size": [
+1080,
+320
+]
+},
+"A5-67": {
+"name": "reihe-bueros-text",
+"size": [
+1080,
+320
+]
+},
+"A5-68": {
+"name": "strasse-klein-leer",
+"size": [
+1080,
+200
+]
+},
+"A5-69": {
+"name": "strasse-klein-text",
+"size": [
+1080,
+200
+]
+}
+}

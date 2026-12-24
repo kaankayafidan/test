@@ -1,0 +1,28 @@
+{
+ "duration": 75.367,
+ "voice": "assets/media/ad1.voice.wav",
+ "voiceWav": "assets/media/ad1.voice.wav",
+ "cam": null,
+ "cuts": [
+  5.7,
+  9.455,
+  13.2,
+  14.955,
+  18.027,
+  22.555,
+  29.982,
+  37.227,
+  43.618,
+  47.445,
+  49.336,
+  52.3,
+  57.782,
+  66.964,
+  72.282
+ ],
+ "tempo": 1.1,
+ "crop": null,
+ "loudness_in": -20.2,
+ "loudness_out": -14.0,
+ "true_peak": -1.6
+}
