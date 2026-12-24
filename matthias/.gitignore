@@ -12,3 +12,9 @@ __pycache__
 briefing/
 assets/paket/
 assets/paket_proxy/
+data/cache/islands/
+# sound files: licence allows use in videos, not passing the files on (tools/fetch_sounds.sh gets them again)
+assets/sfx/
+assets/music/
+# photos of people stay local (ffmpeg line for the still: see src/scenes/README.md)
+assets/img/

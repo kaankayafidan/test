@@ -198,8 +198,8 @@ function buildScene(segName, ctx) {
   if (fs.existsSync(file)) src = fs.readFileSync(file, "utf8");
   else src = placeholderScene(segName);
   const evalExpr = (expr) => {
-    const f = new Function("C", "E", "DUR", "WORDS", "FMT", "G", "GS", "F", "AD", `return (${expr});`);
-    const v = f(ctx.C, ctx.E, ctx.DUR, ctx.WORDS, ctx.FMTDATA, graphic, graphicSize, (a, b) => (ctx.FMTDATA.fmt === "4x5" ? a : b), ctx.AD);
+    const f = new Function("C", "E", "DUR", "WORDS", "FMT", "G", "GS", "F", "AD", "HAS", `return (${expr});`);
+    const v = f(ctx.C, ctx.E, ctx.DUR, ctx.WORDS, ctx.FMTDATA, graphic, graphicSize, (a, b) => (ctx.FMTDATA.fmt === "4x5" ? a : b), ctx.AD, (f) => fs.existsSync(P(f)));
     return typeof v === "number" ? String(r3(v)) : String(v);
   };
   src = src.replace(/\{\{([\s\S]+?)\}\}/g, (_, e) => evalExpr(e));
@@ -323,13 +323,15 @@ function captionsHtml(words, fmt, total, ad) {
         sets.push(`tl.set("#${w.id}", { color: "${ad.color}" }, ${r3(on)});`, `tl.set("#${w.id}", { color: "#FFFFFF" }, ${r3(Math.max(on + 0.04, off))});`);
       });
       const end = Math.min(g.end, total);
-      return `    <div id="cap-g${gi}" class="clip capg" data-start="${r3(g.start)}" data-duration="${r3(Math.max(0.05, end - g.start))}">${lines}</div>`;
+      const lift = ad.circle === "center" && fmt === "9x16" && g.start < BIG_S + 0.4 ? " capup" : "";
+      return `    <div id="cap-g${gi}" class="clip capg${lift}" data-start="${r3(g.start)}" data-duration="${r3(Math.max(0.05, end - g.start))}">${lines}</div>`;
     })
     .join("\n");
   return `<template>
   <style>
     #root { position: absolute; inset: 0; pointer-events: none; }
     .capg { position: absolute; left: ${cap.x}px; top: ${cap.cy - cap.h / 2}px; width: ${cap.w}px; height: ${cap.h}px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .capup { margin-top: -26px; }
     .capl { display: block; white-space: nowrap; font-family: 'Poppins'; font-weight: 700; line-height: 80px; }
     .capw { display: inline-block; margin: 0 11px; color: #FFFFFF; text-shadow: ${OUTLINE}; }
   </style>
@@ -456,6 +458,7 @@ for (const ad of SEG.ads) {
       name, duration: s.dur, tempo: ad.tempo, placeholder: s.placeholder,
       voice: s.media?.voiceWav ? [{ src: s.media.voiceWav, start: 0 }] : [],
       sfx: sfx.map((x) => ({ src: x.src, start: r3(x.start), gainDb: x.gainDb })), music: fs.existsSync(P(music)) ? music : null,
+      ambience: ad.ambience && fs.existsSync(P(ad.ambience)) ? ad.ambience : null,
       cues: s.C,
     }, null, 2));
     manifest.push({ name, dir: path.relative(ROOT, dir), duration: s.dur, placeholder: s.placeholder });
